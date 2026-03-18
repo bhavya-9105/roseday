@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fdecef;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 30px;
+  color: #b11226;
+}
+
+p {
+  color: #b11226;
+}
+
+.rose {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  margin: 60px auto;
+}
+
+.petal {
+  position: absolute;
+  width: 90px;
+  height: 130px;
+  background: radial-gradient(circle at top, #ff6f91, #d81b60);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform-origin: center bottom;
+  cursor: pointer;
+}
+
+/* Perfect circular layout */
+.petal:nth-child(1) { transform: rotate(0deg) translateY(-110px); }
+.petal:nth-child(2) { transform: rotate(51deg) translateY(-110px); }
+.petal:nth-child(3) { transform: rotate(102deg) translateY(-110px); }
+.petal:nth-child(4) { transform: rotate(153deg) translateY(-110px); }
+.petal:nth-child(5) { transform: rotate(204deg) translateY(-110px); }
+.petal:nth-child(6) { transform: rotate(255deg) translateY(-110px); }
+.petal:nth-child(7) { transform: rotate(306deg) translateY(-110px); }
+
+/* Modal */
+#modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+}
+
+#modal img {
+  #modal img {
+  width: auto !important;
+  height: auto !important;
+  max-width: 85vw !important;
+  max-height: 70vh !important;
+  display: block;
+  margin: 10vh auto;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 105, 135, 0.8);
+}
+
+
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 105, 135, 0.8);
+
+}
+
+#close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+}
+@media (max-width: 600px) {
+  .rose {
+    transform: scale(0.8);
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+}
